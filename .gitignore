@@ -1,0 +1,23 @@
+# Variables de entorno
+.env
+.env.local
+.env.production
+.env.development
+
+# Docker
+docker-compose.override.yml
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
